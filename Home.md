@@ -1,4 +1,4 @@
-Description
+## Description
 
 HOW TO MAKE MONEY ONLINE: Learn how to make money from home with my step-by-step plan to build a $5,000 per month passive income website portfolio (based on building 10 websites that make at least $500 per month each).
 
@@ -41,5 +41,7 @@ This isn't a get rich quick scheme. This is a business. Except with this busines
 That's the kind of business I teach you in this course. 
 
 NOTE: Throughout my course you will be referred to video lessons. While everything in video lessons are as up to date as possible (I frequently update the video lessons), the place to check for the most up-to-date information is in the video descriptions (on the same page you watch the videos). This can be the video descriptions on the pages of the LIONS CLUB website, or the video description of the investingBD or YouTube pages. Be sure to read the video descriptions of each video before watching the video itself. 
+
+
 
 =https://web.facebook.com/shihabrahmanimaruf=
